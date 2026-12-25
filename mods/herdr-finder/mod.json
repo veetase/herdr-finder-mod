@@ -1,0 +1,5 @@
+{
+  "place": "none",
+  "overlay": { "kind": "dialog", "modal": true, "width": 0.94, "height": 0.88 },
+  "palette": [{ "title": "Find workspace or worktree", "command": "mod.open", "args": { "name": "herdr-finder" }, "words": "agent fuzzy preview" }]
+}

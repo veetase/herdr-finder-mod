@@ -1,0 +1,48 @@
+{
+  "global": {
+    "ctrl-b": "mod.open:herdr-prefix"
+  },
+  "terminal": {
+    "ctrl-b": "mod.open:herdr-prefix"
+  },
+  "mod:herdr-prefix": {
+    "ctrl-b": "herdr-prefix.send-prefix",
+    "w": "herdr-prefix.find",
+    "j": "herdr-prefix.workspace-down",
+    "k": "herdr-prefix.workspace-up",
+    "c": "herdr-prefix.new-tab",
+    "shift-5": "herdr-prefix.split-right",
+    "shift-'": "herdr-prefix.split-down",
+    "x": "herdr-prefix.close-pane",
+    "n": "herdr-prefix.next-tab",
+    "p": "herdr-prefix.prev-tab",
+    "h": "herdr-prefix.focus-left",
+    "l": "herdr-prefix.focus-right",
+    "shift-n": "herdr-prefix.new-space",
+    "left": "herdr-prefix.focus-left",
+    "right": "herdr-prefix.focus-right",
+    "down": "herdr-prefix.focus-down",
+    "up": "herdr-prefix.focus-up",
+    "shift-j": "herdr-prefix.next-space",
+    "shift-k": "herdr-prefix.prev-space",
+    "z": "herdr-prefix.zoom",
+    "d": "herdr-prefix.minimize",
+    "1": "herdr-prefix.tab-1",
+    "2": "herdr-prefix.tab-2",
+    "3": "herdr-prefix.tab-3",
+    "4": "herdr-prefix.tab-4",
+    "5": "herdr-prefix.tab-5",
+    "6": "herdr-prefix.tab-6",
+    "7": "herdr-prefix.tab-7",
+    "8": "herdr-prefix.tab-8",
+    "9": "herdr-prefix.tab-9",
+    "0": "herdr-prefix.tab-10"
+  },
+  "mod:herdr-finder": {
+    "ctrl-x": "herdr-finder.close",
+    "ctrl-d": "herdr-finder.remove",
+    "ctrl-shift-d": "herdr-finder.force",
+    "ctrl-t": "herdr-finder.new",
+    "ctrl-r": "herdr-finder.rename"
+  }
+}
