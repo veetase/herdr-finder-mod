@@ -2,7 +2,9 @@
 
 Find the agent that needs you without visiting every workspace. Search across open spaces and Git worktrees, preview the selected terminal or Git status, then press Enter to jump in.
 
-![Herdr Finder with example workspaces and a sample agent response](preview.png)
+![Herdr Finder demo: filter workspaces by typing map, preview the next agent, toggle Git status, and use ! to find agents waiting for input](demo.gif)
+
+[View the animation](demo.gif) · [Static screenshot](preview.png) · Recorded in Herdr App with fictional workspaces.
 
 ## Install
 
